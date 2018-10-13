@@ -1,0 +1,1 @@
+This page will detail for users how ForestSim works.
