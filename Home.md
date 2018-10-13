@@ -1,5 +1,7 @@
 # User Guide
 * Getting Started
+** User Interface
+** Programmatic Extensions
 * Technical Details
 
 # About ForestSim
