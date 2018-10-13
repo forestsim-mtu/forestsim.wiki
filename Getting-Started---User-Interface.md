@@ -1,1 +1,0 @@
-This page will outline how to use ForestSim as a stand-alone application.
