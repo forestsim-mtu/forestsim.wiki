@@ -16,3 +16,7 @@ protected void initializeMarketplace() throws ForestSimException {
 Q. Why am I seeing "WARNING: discarded [NUMBER] parcels due to invalid geometry." in my output? 
 
 A. There are two main causes of this that you should be aware of. First, depending upon the size of the parcel and the size of the pixels in your raster, there may not be enough of the pixel in the parcel's polygon for it to register. In this cases you should double check the geometry in a GIS program like [GRASS GIS](https://grass.osgeo.org/). Second, all files being used in the model (e.g., NLCD raster, parcel polygon's, etc.) need to have the same projection. ForestSim is not capable of automatically adjusting the projection(s) for the model.
+
+Q. Why are my pixels sizes/areas so unusual? In ArcMap it shows that they are set to 30 meters.
+
+A. ForestSim uses the cellsize that is reported in the ESRI ASCII file, so double check that they match watch you expect. It's not uncommon for the cellsize to contain a value such as 0.00034716135928183 which would imply that the pixel dimensions are in arc seconds.
